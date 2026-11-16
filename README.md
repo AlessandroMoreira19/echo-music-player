@@ -8,8 +8,6 @@
   <img src="./assets/mascote_play.png" width="72" alt="Nyx Play" />
 </p>
 
-> Projeto da disciplina **CCP150 — Desenvolvimento de Aplicativos Móveis** (Centro Universitário FEI — Prof. Isaac).
-
 ---
 
 ## 📌 Visão Geral e Requisitos
