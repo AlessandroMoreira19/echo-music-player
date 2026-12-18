@@ -13,6 +13,12 @@
   </p>
 
   <p>
+    <a href="https://echo-music-player.vercel.app" target="_blank">
+      <img src="https://img.shields.io/badge/Demo_ao_Vivo-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Acessar Demo ao Vivo" />
+    </a>
+  </p>
+
+  <p>
     <img src="https://img.shields.io/badge/React_Native-0.88-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React Native" />
     <img src="https://img.shields.io/badge/Expo-58-000020?style=flat-square&logo=expo&logoColor=white" alt="Expo" />
     <img src="https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
@@ -157,6 +163,7 @@ echo-music-player/
 
 Desenvolvido por **Alessandro Moreira**
 
+- **Demo ao Vivo:** [echo-music-player.vercel.app](https://echo-music-player.vercel.app)
 - **Portfólio:** [alessandromoreira19.vercel.app](https://alessandromoreira19.vercel.app)
 - **Página do Projeto:** [alessandromoreira19.vercel.app/projetos/echo-music-player](https://alessandromoreira19.vercel.app/projetos/echo-music-player)
 - **GitHub:** [@AlessandroMoreira19](https://github.com/AlessandroMoreira19)
