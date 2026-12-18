@@ -13,7 +13,7 @@
   </p>
 
   <p>
-    <a href="https://echo-music-player.vercel.app" target="_blank">
+    <a href="https://echo-music-player-xi.vercel.app" target="_blank">
       <img src="https://img.shields.io/badge/Demo_ao_Vivo-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Acessar Demo ao Vivo" />
     </a>
   </p>
@@ -163,7 +163,7 @@ echo-music-player/
 
 Desenvolvido por **Alessandro Moreira**
 
-- **Demo ao Vivo:** [echo-music-player.vercel.app](https://echo-music-player.vercel.app)
+- **Demo ao Vivo:** [echo-music-player-xi.vercel.app](https://echo-music-player-xi.vercel.app)
 - **Portfólio:** [alessandromoreira19.vercel.app](https://alessandromoreira19.vercel.app)
 - **Página do Projeto:** [alessandromoreira19.vercel.app/projetos/echo-music-player](https://alessandromoreira19.vercel.app/projetos/echo-music-player)
 - **GitHub:** [@AlessandroMoreira19](https://github.com/AlessandroMoreira19)
